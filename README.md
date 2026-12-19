@@ -74,15 +74,15 @@ or `-Reset` and start over.
 
 ## Configuration
 
-Copy `.env.example` to `.env` and fill in what you need. Only non-empty values are passed to the container,
+Copy `.env.example` to `.env` and fill in what you need. Which agent reads which variable depends on the agent; check its docs. Only non-empty values are passed to the container,
 as environment variables for that run. They are not written to disk or baked into the image.
 
-| Variable | Used by |
+| Variable | Purpose |
 | --- | --- |
-| `ANTHROPIC_API_KEY` | Claude Code, Pi |
-| `OPENAI_API_KEY` | Codex, Pi |
-| `GEMINI_API_KEY` | Gemini-based tooling |
-| `OPENROUTER_API_KEY` | Pi, Hermes |
+| `ANTHROPIC_API_KEY` | Anthropic API access |
+| `OPENAI_API_KEY` | OpenAI API access |
+| `GEMINI_API_KEY` | Google Gemini API access |
+| `OPENROUTER_API_KEY` | OpenRouter API access (agents that support it) |
 | `GH_TOKEN` | GitHub CLI (`gh`) |
 | `GIT_AUTHOR_*`, `GIT_COMMITTER_*` | git identity in the container |
 
